@@ -14,7 +14,7 @@ Swing Drop, sallanan bir topu doğru anda bırakıp bardağa düşürmeye dayana
 - Oyun ilerlemeniz yalnızca cihazınızda saklanır. Saye Labs'ın kullanıcı verisi tuttuğu bir sunucu yoktur.
 - Oyunda Google AdMob reklamları gösterilir. Reklamlar için cihaz tanımlayıcıları ve teknik bilgiler Google tarafından işlenir.
 - Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılardan reklamlar için Google'ın izin yönetim aracıyla onay istenir.
-- "Reklamları kaldır" satın alması Google Play Faturalandırma üzerinden yapılır. Ödeme bilgileriniz Saye Labs'a ulaşmaz.
+- "Reklamları kaldır" ve altın paketi satın almaları Google Play Faturalandırma üzerinden yapılır. Ödeme bilgileriniz Saye Labs'a ulaşmaz.
 - Konum, kamera, mikrofon, kişiler veya depolama izni istenmez.
 
 ## 2. Cihazınızda saklanan veriler
@@ -22,7 +22,8 @@ Swing Drop, sallanan bir topu doğru anda bırakıp bardağa düşürmeye dayana
 - **İlerleme:** Açılan bölümler, yıldızlar, son oynanan bölüm, sonsuz mod rekoru.
 - **Cüzdan ve görünümler:** Altın bakiyesi, satın alınan ve kullanılan top, ip ve bardak görünümleri.
 - **Tercihler:** Tema (açık/koyu) ve "reklamları kaldır" durumu.
-- **Reklam sayaçları:** Ödüllü reklamla günlük kazanılan altın sayısı.
+- **Günlük sayaçlar:** Ödüllü reklamla kazanılan altın ve kullanılan dirilme hakları.
+- **Satın alma kayıtları:** Tamamlanan altın paketi satın almalarının Google Play işlem kimlikleri (aynı satın almanın iki kez yüklenmemesi için).
 
 Bu veriler cihazdaki uygulama klasöründe tutulur ve internete gönderilmez. Android'in yedekleme özelliği açıksa Google hesabınıza yedeklenebilir; bu yedekleme Android ve Google tarafından yönetilir.
 
@@ -30,7 +31,7 @@ Bu veriler cihazdaki uygulama klasöründe tutulur ve internete gönderilmez. An
 
 ### Google AdMob (reklamlar)
 
-Oyun, ödüllü reklamlar (isteğe bağlı, örneğin "2x altın") ve bölümler arasında geçiş reklamları gösterir. Google AdMob bu reklamları sunmak, ölçmek ve kötüye kullanımı önlemek için şunları işleyebilir:
+Oyun, ödüllü reklamlar (isteğe bağlı, örneğin "2x altın" veya dirilme) ve bölümler arasında geçiş reklamları gösterir. Google AdMob bu reklamları sunmak, ölçmek ve kötüye kullanımı önlemek için şunları işleyebilir:
 
 - reklam kimliği (Android Advertising ID),
 - IP adresi, cihaz modeli, işletim sistemi ve dil gibi teknik bilgiler,
@@ -44,7 +45,7 @@ AEA, Birleşik Krallık ve İsviçre'de oyun ilk açılışta reklam izni ister.
 
 ### Google Play Faturalandırma (satın alma)
 
-"Reklamları kaldır" satın alması Google Play üzerinden yapılır. Oyun yalnızca satın almanın yapılıp yapılmadığını öğrenir. Kart ve ödeme bilgileri Google tarafından işlenir: [Google Play Hizmet Şartları](https://play.google.com/about/play-terms/).
+"Reklamları kaldır" ve altın paketleri Google Play üzerinden satın alınır. Oyun yalnızca satın almanın yapılıp yapılmadığını ve işlem kimliğini öğrenir. Kart ve ödeme bilgileri Google tarafından işlenir: [Google Play Hizmet Şartları](https://play.google.com/about/play-terms/).
 
 ## 4. İzinler
 
@@ -80,7 +81,7 @@ Swing Drop is an Android game where you release a swinging ball at the right mom
 - Your progress is stored only on your device. Saye Labs runs no server that stores user data.
 - The game shows Google AdMob ads. Google processes device identifiers and technical data to serve them.
 - Users in the EEA, the UK and Switzerland are asked for consent through Google's consent tool.
-- The "remove ads" purchase goes through Google Play Billing. Saye Labs never receives your payment details.
+- The "remove ads" and coin pack purchases go through Google Play Billing. Saye Labs never receives your payment details.
 - The game does not request location, camera, microphone, contacts or storage permissions.
 
 ## 2. Data stored on your device
@@ -88,7 +89,8 @@ Swing Drop is an Android game where you release a swinging ball at the right mom
 - **Progress:** unlocked levels, stars, last level played, endless mode best score.
 - **Wallet and skins:** coin balance, owned and equipped ball, rope and cup skins.
 - **Preferences:** theme (light/dark) and the "remove ads" state.
-- **Ad counters:** coins earned from rewarded ads today.
+- **Daily counters:** coins earned from rewarded ads and revives used today.
+- **Purchase records:** Google Play order tokens of completed coin pack purchases (so one purchase is never paid twice).
 
 This data stays in the app's folder on your device and is not sent over the internet. If Android backup is on, it may be backed up to your Google account, managed by Android and Google.
 
@@ -96,7 +98,7 @@ This data stays in the app's folder on your device and is not sent over the inte
 
 ### Google AdMob (ads)
 
-The game shows rewarded ads (optional, for example "2x coins") and interstitial ads between levels. To serve and measure ads and prevent fraud, Google AdMob may process:
+The game shows rewarded ads (optional, for example "2x coins" or a revive) and interstitial ads between levels. To serve and measure ads and prevent fraud, Google AdMob may process:
 
 - the advertising ID (Android Advertising ID),
 - IP address and technical data such as device model, OS version and language,
@@ -110,7 +112,7 @@ In the EEA, the UK and Switzerland the game asks for ad consent on first launch.
 
 ### Google Play Billing (purchases)
 
-The "remove ads" purchase is made through Google Play. The game only learns whether the purchase was made. Card and payment details are handled by Google: [Google Play Terms of Service](https://play.google.com/about/play-terms/).
+"Remove ads" and coin packs are bought through Google Play. The game only learns whether the purchase was made and its order token. Card and payment details are handled by Google: [Google Play Terms of Service](https://play.google.com/about/play-terms/).
 
 ## 4. Permissions
 
